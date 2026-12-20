@@ -1,12 +1,6 @@
-## Hi there 👋
+## nanoMMO
 
-<!--
+A nano-MMO built from scratch in C++, with a focus on the under-the-hood engineering and techniques.
 
-**Here are some ideas to get you started:**
+Learn how a Massive Multiplayer Online Role-Playing Game brings together the most fundamental and advanced techniques and algorithms to drive a persistent world as a distributed-system simulation at scale. nanoMMO is an open-source MMORPG (attempt) being built from scratch in C++ (and other languages), with a devlog on YouTube that documents many of the decisions and much of the programming it takes to engineer a project this complex, from the client that draws the world to the servers that keep it running.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
